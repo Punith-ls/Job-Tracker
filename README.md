@@ -265,12 +265,9 @@ npm run build
 
 ## 13. Screenshots
 
-> _Add screenshots of your running application here before submitting to GitHub:_
->
-> - Dashboard overview (`docs/dashboard.png`)
-> - My Applications table with search & filter (`docs/applications.png`)
-> - Add / Edit Application form (`docs/form.png`)
-> - Delete confirmation modal (`docs/delete-modal.png`)
+### Dashboard Overview
+
+![JobTrack dashboard overview](docs/dashboard.png)
 
 ## 14. Testing Details
 
