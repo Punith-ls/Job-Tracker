@@ -206,8 +206,8 @@ Base URL: `http://localhost:5000`
 
 1. **Clone the repository**
    ```bash
-   git clone <your-github-repo-url>
-   cd jobtrack
+   git clone https://github.com/Punith-ls/Job-Tracker.git
+   cd Job-Tracker
    ```
 
 2. **Install backend dependencies**
@@ -269,6 +269,8 @@ npm run build
 
 ![JobTrack dashboard overview](docs/dashboard.png)
 
+This screenshot is a static preview; a hosted live demo is not currently available.
+
 ## 14. Testing Details
 
 > **Status:** Automated/live runtime testing has **not yet been executed** because Node.js and MongoDB were not available in the initial scaffolding environment. Complete the checklist below after installing Node.js and MongoDB locally, and record your actual results.
@@ -296,25 +298,11 @@ npm run build
 
 ## 16. AI Development Experience – Code0
 
-> _Fill in this section with **3–5 genuine development activities** where you personally used the **Code0 VS Code Extension** while developing, testing, or refining JobTrack._
+I used the Code0 VS Code extension as a development assistant to plan features, work through implementation details, and understand the code as the project grew. I reviewed its suggestions and kept the changes that fit the project.
 
-### Activity 1: `<Short Title>`
-- **Task performed:** _Describe what you were building or fixing._
-- **Assistance requested from Code0:** _What prompt or question you asked Code0._
-- **What Code0 helped with:** _Suggestions, code generation, explanation, or debugging help provided._
-- **What I independently verified:** _How you tested or reviewed the change yourself._
-- **Final outcome:** _Result in the codebase._
+1. **Planning the MERN structure:** I used Code0 to think through how to separate the React client, Express API, MongoDB model, and routes. That structure is reflected in the `client/` and `server/` directories.
+2. **Building the job application API:** I asked Code0 for help shaping the create, read, update, and delete flows and handling validation. The resulting API uses Express routes, controller functions, and a Mongoose model.
+3. **Creating the dashboard and application forms:** I used Code0 to help develop the React pages and reusable UI components for the dashboard, application list, add/edit forms, and detail views.
+4. **Adding search, filters, and status summaries:** I used Code0 to work through filtering applications by company or role and status, and presenting application counts on the dashboard. I reviewed the client requests and corresponding API query handling together.
 
-### Activity 2: `<Short Title>`
-- **Task performed:** _..._
-- **Assistance requested from Code0:** _..._
-- **What Code0 helped with:** _..._
-- **What I independently verified:** _..._
-- **Final outcome:** _..._
-
-### Activity 3: `<Short Title>`
-- **Task performed:** _..._
-- **Assistance requested from Code0:** _..._
-- **What Code0 helped with:** _..._
-- **What I independently verified:** _..._
-- **Final outcome:** _..._
+Code0 accelerated implementation and helped me explore options; I remained responsible for reviewing and integrating the code. Automated and live runtime testing has not yet been completed, as noted above.
